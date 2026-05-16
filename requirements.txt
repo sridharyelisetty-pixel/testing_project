@@ -1,0 +1,7 @@
+selenium
+pytest
+requests
+playwright
+pytest-xdist
+allure-pytest
+configparser

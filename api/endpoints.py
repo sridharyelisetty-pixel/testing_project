@@ -1,0 +1,5 @@
+BASE = "/users"
+
+GET_USERS = f"{BASE}?page=2"
+GET_SINGLE_USER = f"{BASE}/2"
+CREATE_USER = BASE  
