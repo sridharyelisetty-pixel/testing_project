@@ -19,10 +19,13 @@ pipeline {
 
         stage('Generate Allure Report') {
             steps {
-                allure includeProperties: false,
-                jdk: '',
-                results: [[path: 'reports']]
-            }
-        }
+        allure([
+            includeProperties: false,
+            jdk: '',
+            results: [[path: 'reports']],
+            commandline: 'allure'
+        ])
+    }
+}
     }
 }
